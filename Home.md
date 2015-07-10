@@ -1,1 +1,1 @@
-![Alumni Project Schema](http://s1028.photobucket.com/user/Kurt_Schnelker/media/Alumni_Project_Schema_zpsz9r1kv4f.png.html)
+![Alumni Project Schema](http://i1028.photobucket.com/albums/y350/Kurt_Schnelker/Alumni_Project_Schema_zpsz9r1kv4f.png?t=1436458953)
